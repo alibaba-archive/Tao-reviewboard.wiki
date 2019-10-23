@@ -9,4 +9,4 @@ V1.0.0 发布时间 2011年10月。主要功能：pre和post方式提交rb的req
 ### 插件如何安装：
 下载后，将plugins下两个jar包拷贝至eclipse下的dropins目录（推荐）或者是plugins目录下即可。
 ### 插件联系人：
-王小华-花名千丫 qianya@taobao.com ,黄涛-花名智清 zhiqing.ht@alibaba-inc.com
+王小华-花名千丫 qianya@taobao.com\88370606@qq.com ,黄涛-花名智清 zhiqing.ht@alibaba-inc.com
